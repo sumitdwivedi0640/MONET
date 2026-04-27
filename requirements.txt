@@ -1,0 +1,10 @@
+tensorflow>=2.13.0
+numpy>=1.24.0
+pillow>=10.0.0
+tqdm>=4.66.0
+fastapi>=0.110.0
+uvicorn>=0.29.0
+python-multipart>=0.0.9
+streamlit>=1.32.0
+matplotlib>=3.8.0
+scipy>=1.11.0

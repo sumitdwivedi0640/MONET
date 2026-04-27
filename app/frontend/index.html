@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Monet Style Transfer</title>
+    <link rel="stylesheet" href="/frontend/styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Monet Style Transfer</h1>
+      <p class="subtitle">Upload a photo and transform it into Monet style using CycleGAN.</p>
+
+      <section class="card">
+        <label for="fileInput" class="label">Choose Image</label>
+        <input id="fileInput" type="file" accept="image/*" />
+        <button id="generateBtn" class="button">Generate Monet Style</button>
+        <p id="status" class="status"></p>
+      </section>
+
+      <section class="grid">
+        <article class="card">
+          <h2>Original</h2>
+          <img id="originalPreview" class="preview" alt="Original preview" />
+        </article>
+        <article class="card">
+          <h2>Generated</h2>
+          <img id="generatedPreview" class="preview" alt="Generated preview" />
+          <a id="downloadLink" class="button ghost hidden" download="monet_output.jpg">Download Output</a>
+        </article>
+      </section>
+    </main>
+
+    <script src="/frontend/script.js"></script>
+  </body>
+</html>
